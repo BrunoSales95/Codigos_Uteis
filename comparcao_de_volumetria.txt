@@ -1,0 +1,200 @@
+PREMISSAS DE COMPARAÇÃO ESTATÍSTICA, VOLUMETRIA E DESCOBERTA DE ANOMALIAS
+Análise comparativa de dois arquivos CSV com quantidades diferentes de registros
+
+OBJETIVO
+Estabelecer premissas para comparar dois conjuntos de dados mesmo quando possuem quantidades diferentes de registros. A análise deve ir além da contagem total: deve utilizar estatísticas, cálculos, proporções, correlações, padrões, agrupamentos, testes, tendências e identificação de outliers e anomalias.
+
+RESTRIÇÕES DE ESCOPO
+- Não utilizar tamanho físico de arquivo, MB, GB, bytes, espaço em disco ou consumo de memória como critério de análise.
+- Priorizar contagens de registros, frequências, taxas, proporções, distribuições e medidas estatísticas.
+- Quando os volumes forem diferentes, não comparar apenas contagens absolutas: utilizar também medidas relativas, taxas, proporções e subconjuntos equivalentes.
+- Sempre que possível, assegurar que os dois arquivos representem períodos, populações e critérios de seleção comparáveis.
+- Não concluir causalidade a partir de correlação. Registrar limitações, vieses e incertezas.
+- Selecionar os testes e métodos conforme a natureza dos dados, o tamanho das amostras e suas premissas.
+
+150 PREMISSAS DE ANÁLISE
+
+01. CONTAGEM E DIFERENÇA DE VOLUME
+001. Comparar a quantidade total de registros dos dois arquivos e calcular a diferença absoluta.
+002. Calcular a variação percentual da quantidade de registros entre o arquivo A e o arquivo B.
+003. Identificar qual arquivo possui maior quantidade de registros e quantificar a distância entre eles.
+004. Calcular a razão entre as quantidades de registros dos arquivos, indicando quantas vezes um supera o outro.
+005. Verificar se a diferença de quantidade é pequena, moderada ou elevada segundo limites definidos para a análise.
+006. Calcular a participação percentual de cada arquivo no total combinado de registros.
+007. Identificar se a diferença de quantidade permanece proporcional quando os arquivos são comparados por subconjuntos equivalentes.
+008. Comparar a quantidade de registros válidos em cada arquivo, considerando o mesmo critério de validade.
+009. Calcular a diferença entre a quantidade total e a quantidade efetivamente considerada na análise em cada arquivo.
+010. Verificar se a diferença de volume pode ser explicada por períodos, populações ou critérios de seleção distintos.
+011. Estimar a faixa esperada de diferença de quantidade com base em comparações históricas equivalentes.
+012. Identificar variações de quantidade que ultrapassem uma tolerância percentual previamente estabelecida.
+013. Calcular a contribuição de cada subconjunto para a diferença total de registros entre os arquivos.
+014. Determinar se a diferença de quantidade está concentrada em poucos subconjuntos ou distribuída entre vários.
+015. Classificar a diferença de volume como crescimento, redução, estabilidade ou inconclusiva, conforme a referência adotada.
+
+02. ESTATÍSTICAS DESCRITIVAS COMPARATIVAS
+016. Comparar média, mediana, mínimo e máximo das variáveis numéricas comuns aos dois arquivos.
+017. Calcular a diferença absoluta e percentual entre as médias dos dois arquivos.
+018. Comparar medianas para verificar se a diferença observada é influenciada por valores extremos.
+019. Calcular quartis e comparar a posição dos valores em cada distribuição.
+020. Comparar os percentis 5, 10, 25, 50, 75, 90, 95 e 99 entre os arquivos.
+021. Calcular amplitude total e verificar qual conjunto apresenta maior intervalo de valores.
+022. Comparar variância e desvio padrão para avaliar diferenças de dispersão.
+023. Calcular o coeficiente de variação e comparar a variabilidade relativa entre os arquivos.
+024. Comparar a média aparada para reduzir a influência de valores extremos.
+025. Calcular a média ponderada quando a composição dos grupos justificar ponderação.
+026. Comparar a soma dos valores e separar o efeito do volume do efeito do valor médio.
+027. Calcular estatísticas robustas, como mediana e desvio absoluto mediano, para conjuntos assimétricos.
+028. Verificar se estatísticas semelhantes escondem distribuições internas diferentes.
+029. Comparar a proporção de observações abaixo, dentro e acima de faixas de referência.
+030. Calcular intervalos de confiança para estimativas comparáveis, quando as premissas estatísticas forem atendidas.
+
+03. DISTRIBUIÇÕES, CONCENTRAÇÕES E ASSIMETRIA
+031. Comparar o formato das distribuições numéricas dos dois arquivos.
+032. Identificar assimetria positiva ou negativa e medir sua intensidade.
+033. Comparar curtose para avaliar diferenças na concentração central e nas caudas das distribuições.
+034. Medir a concentração de ocorrências em intervalos de valores equivalentes.
+035. Identificar intervalos com maior frequência em cada arquivo e comparar sua participação.
+036. Comparar histogramas usando os mesmos limites de intervalos.
+037. Medir a distância entre distribuições por métricas adequadas, como distância de Wasserstein.
+038. Calcular divergência entre distribuições, como Jensen-Shannon, quando aplicável.
+039. Identificar deslocamentos da distribuição entre os arquivos, mesmo quando as médias forem próximas.
+040. Verificar se um arquivo apresenta distribuição multimodal e o outro não.
+041. Comparar a concentração dos valores nos extremos inferiores e superiores.
+042. Calcular a proporção acumulada de ocorrências até determinados pontos de corte.
+043. Identificar concentração excessiva em valores específicos ou arredondados.
+044. Comparar a entropia das distribuições para avaliar diferenças de diversidade.
+045. Verificar se a diferença de volume altera a aparência das distribuições quando as frequências são convertidas em proporções.
+
+04. FREQUÊNCIAS E COMPOSIÇÃO
+046. Comparar frequências absolutas de cada categoria comum aos dois arquivos.
+047. Comparar frequências relativas para neutralizar o efeito de volumes diferentes.
+048. Identificar categorias presentes em um arquivo e ausentes no outro.
+049. Medir a diferença percentual de participação de cada categoria.
+050. Identificar categorias que concentram parcela desproporcional dos registros.
+051. Calcular a participação acumulada das categorias mais frequentes.
+052. Comparar o ranking das categorias por frequência nos dois arquivos.
+053. Medir a similaridade entre as composições categóricas dos arquivos.
+054. Identificar categorias cuja frequência cresceu ou diminuiu além do esperado.
+055. Comparar o número de categorias efetivamente observadas em cada arquivo.
+056. Calcular índices de diversidade e concentração, como Shannon e Herfindahl-Hirschman.
+057. Identificar categorias raras cuja ocorrência varia significativamente entre os arquivos.
+058. Verificar se diferenças de composição explicam diferenças nas estatísticas gerais.
+059. Comparar a proporção de registros por grupo, faixa ou segmento equivalente.
+060. Identificar mudanças de participação que possam indicar alteração no perfil da população observada.
+
+05. CORRELAÇÕES E ASSOCIAÇÕES
+061. Calcular correlações de Pearson entre variáveis numéricas comuns em cada arquivo.
+062. Calcular correlações de Spearman para identificar associações monotônicas menos sensíveis a valores extremos.
+063. Calcular correlações de Kendall quando a quantidade de observações ou a natureza dos dados recomendar essa medida.
+064. Comparar a intensidade e a direção das correlações entre os dois arquivos.
+065. Identificar relações que aparecem em apenas um dos arquivos.
+066. Detectar inversões de correlação, quando uma associação positiva se torna negativa ou vice-versa.
+067. Calcular correlações parciais para avaliar associações controlando outras variáveis.
+068. Identificar pares de variáveis com correlação muito elevada e possível multicolinearidade.
+069. Medir associações entre variáveis categóricas por estatísticas apropriadas, como qui-quadrado e V de Cramér.
+070. Investigar relações não lineares que não sejam capturadas pela correlação de Pearson.
+071. Comparar matrizes de correlação e destacar as maiores diferenças entre os arquivos.
+072. Verificar se correlações observadas permanecem estáveis em subconjuntos comparáveis.
+073. Identificar associações ocultas que surgem somente após segmentação dos dados.
+074. Testar se uma associação aparente é explicada por diferenças na composição dos grupos.
+075. Registrar que correlação indica associação e não comprova, por si só, causalidade.
+
+06. PADRÕES, SEGMENTOS E AGRUPAMENTOS
+076. Identificar padrões recorrentes de comportamento presentes nos dois arquivos.
+077. Descobrir agrupamentos de observações com características semelhantes em cada arquivo.
+078. Comparar a quantidade e a proporção de elementos pertencentes a cada agrupamento.
+079. Verificar se os agrupamentos encontrados em um arquivo também aparecem no outro.
+080. Identificar segmentos exclusivos ou significativamente mais representados em um dos arquivos.
+081. Comparar perfis médios e medianos dos agrupamentos equivalentes.
+082. Medir a similaridade entre agrupamentos por métricas apropriadas.
+083. Identificar subgrupos que apresentam comportamento muito diferente do conjunto geral.
+084. Detectar combinações frequentes de ocorrências que indiquem padrões recorrentes.
+085. Identificar regras de associação entre eventos ou categorias, quando aplicável.
+086. Comparar a frequência de padrões combinados nos dois arquivos.
+087. Detectar mudanças no perfil predominante dos registros entre os arquivos.
+088. Verificar se a diferença de volume está concentrada em agrupamentos específicos.
+089. Identificar grupos pequenos com comportamento consistente, mas pouco visível nas estatísticas globais.
+090. Comparar a estabilidade dos agrupamentos quando a análise é repetida em amostras equivalentes.
+
+07. OUTLIERS E ANOMALIAS
+091. Detectar valores extremos usando o intervalo interquartil e comparar sua incidência nos dois arquivos.
+092. Identificar outliers por escore-z, considerando as limitações desse método em distribuições não normais.
+093. Aplicar o desvio absoluto mediano para detectar valores atípicos de forma robusta.
+094. Comparar a proporção de outliers em cada arquivo, além da contagem absoluta.
+095. Identificar valores extremos que aparecem em apenas um dos arquivos.
+096. Detectar anomalias contextuais, considerando o grupo ou segmento ao qual cada observação pertence.
+097. Identificar anomalias coletivas formadas por conjuntos de observações individualmente comuns.
+098. Detectar combinações incomuns de valores por métodos multivariados.
+099. Comparar a distância dos valores extremos em relação ao centro da distribuição.
+100. Identificar concentrações inesperadas de observações em limites ou valores específicos.
+101. Detectar ocorrências raras cuja frequência seja incompatível com o padrão observado.
+102. Verificar se os outliers são persistentes ou aparecem somente em uma comparação.
+103. Separar possíveis erros de dados de eventos raros que podem ser legítimos.
+104. Medir o impacto dos outliers sobre médias, somas, correlações e demais estatísticas.
+105. Recalcular indicadores com e sem outliers para avaliar a sensibilidade dos resultados.
+
+08. TESTES ESTATÍSTICOS E SIGNIFICÂNCIA
+106. Testar diferenças entre médias com método adequado ao desenho e às premissas dos dados.
+107. Testar diferenças entre medianas ou distribuições quando a comparação de médias não for suficiente.
+108. Aplicar testes de proporções para comparar participações entre os arquivos.
+109. Utilizar o teste qui-quadrado para avaliar diferenças de frequências categóricas.
+110. Aplicar testes exatos quando as frequências esperadas forem pequenas.
+111. Comparar distribuições completas com testes como Kolmogorov-Smirnov, quando apropriado.
+112. Calcular tamanhos de efeito para distinguir relevância prática de significância estatística.
+113. Calcular intervalos de confiança para diferenças de médias, proporções e outras estimativas.
+114. Estimar o poder estatístico e avaliar se o volume disponível permite detectar diferenças relevantes.
+115. Considerar o desequilíbrio entre os tamanhos dos arquivos na escolha dos testes.
+116. Aplicar correções para múltiplas comparações quando muitos testes forem realizados.
+117. Verificar premissas de independência, distribuição e homogeneidade antes de interpretar resultados.
+118. Usar reamostragem ou bootstrap para estimar incerteza quando adequado.
+119. Comparar resultados com e sem ponderação para avaliar o efeito de composições diferentes.
+120. Classificar diferenças como estatisticamente significativas, não significativas ou inconclusivas, sem confundir essas classes com importância prática.
+
+09. TEMPO, TENDÊNCIAS E SAZONALIDADE
+121. Comparar a quantidade de registros por período equivalente nos dois arquivos.
+122. Calcular taxas de crescimento ou redução entre períodos consecutivos.
+123. Identificar tendências de longo prazo e comparar suas inclinações.
+124. Detectar sazonalidade e verificar se os ciclos se repetem nos dois arquivos.
+125. Identificar ciclos recorrentes sem periodicidade fixa.
+126. Comparar frequências por dia da semana, mês, trimestre ou outra janela pertinente.
+127. Detectar picos e quedas incomuns na sequência temporal.
+128. Identificar pontos de inflexão em que a tendência muda de direção.
+129. Detectar quebras estruturais no comportamento ao longo do tempo.
+130. Medir aceleração ou desaceleração das ocorrências.
+131. Calcular o tempo médio e a mediana entre ocorrências sucessivas.
+132. Identificar períodos de maior concentração e intervalos de baixa atividade.
+133. Comparar defasagens temporais entre eventos ou variáveis relacionadas.
+134. Investigar relações de antecedência entre acontecimentos sem presumir causalidade.
+135. Verificar se diferenças de volume decorrem de janelas temporais incomparáveis.
+
+10. PROBABILIDADE, PREVISÃO E DESEMPENHO
+136. Estimar probabilidades de ocorrência de eventos com base nas frequências observadas.
+137. Comparar probabilidades estimadas entre os dois arquivos e quantificar sua incerteza.
+138. Construir projeções de quantidade de ocorrências para períodos futuros, quando houver histórico adequado.
+139. Comparar previsões com valores observados e calcular erros de previsão.
+140. Calcular métricas de erro, como MAE, RMSE e MAPE, respeitando as limitações de cada uma.
+141. Identificar quais variáveis apresentam maior poder preditivo, sem interpretar importância como causalidade.
+142. Estimar risco de ocorrência de eventos raros ou indesejados.
+143. Comparar taxas de ocorrência por grupo para evitar conclusões baseadas apenas em contagens brutas.
+144. Identificar possíveis gargalos por meio de concentrações, atrasos ou quedas de desempenho observáveis.
+145. Calcular indicadores de eficiência como proporções, taxas e resultados por unidade de observação.
+146. Comparar desempenho observado com metas, limites ou referências previamente definidos.
+147. Identificar oportunidades de melhoria nos grupos com maior diferença em relação à referência.
+148. Executar cenários hipotéticos e medir como alterações nas taxas afetam as quantidades projetadas.
+149. Comparar a estabilidade das previsões entre arquivos com volumes diferentes.
+150. Documentar limitações, vieses, incertezas e condições necessárias para interpretar previsões e recomendações.
+
+ORIENTAÇÕES PARA INTERPRETAÇÃO
+- Separar diferença absoluta de diferença percentual. Uma diferença grande em contagem pode representar uma diferença pequena em proporção, ou o contrário.
+- Para distribuições e frequências, usar limites e critérios equivalentes nos dois arquivos.
+- Ao comparar correlações, verificar se as populações e a composição dos grupos são comparáveis.
+- Em amostras de tamanhos muito diferentes, considerar reamostragem, ponderação ou subconjuntos equivalentes quando fizer sentido; registrar o método adotado.
+- Distinguir significância estatística de relevância prática. Informar estimativa, intervalo de confiança, tamanho de efeito e limitações quando aplicável.
+- Tratar outliers como sinal para investigação, não como erro automaticamente. Preservar a possibilidade de eventos raros legítimos.
+- Apresentar resultados globais e segmentados: uma média geral pode ocultar padrões, diferenças entre grupos ou anomalias locais.
+- Registrar método, critérios, limiares, quantidade analisada e resultado para que a comparação seja reproduzível.
+
+BASE CONCEITUAL INCORPORADA
+Este conjunto incorpora as frentes do material fornecido: comportamentos e características dos dados; relações e associações; segmentações e agrupamentos; anomalias e eventos incomuns; evolução e dinâmica; descobertas preditivas e probabilísticas; eficiência e desempenho; qualidade e confiabilidade; e os níveis descritivo, diagnóstico, exploratório, preditivo e prescritivo.
+
+Observação: correlação não comprova causalidade. Previsões e detecção de anomalias dependem da qualidade, representatividade e contexto dos dados. Os resultados devem considerar limitações e vieses.
